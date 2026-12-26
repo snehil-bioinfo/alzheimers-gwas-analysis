@@ -149,4 +149,4 @@ Record the date of each database query, exact trait search, filters, assembly, A
 
 ## Author
 
-Add your name, university/programme, supervisor (if applicable), and project date here.
+Snehil Baranwal, M.Sc. (Biotechnology)
