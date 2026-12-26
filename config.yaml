@@ -1,0 +1,19 @@
+project:
+  trait_search: "Alzheimer disease"
+  species: "hsapiens"
+  max_variants: 30
+  p_value_threshold: 5.0e-8
+  accessed_by: "Student researcher"
+  project_date: "YYYY-MM-DD"
+
+api:
+  gwas_base: "https://www.ebi.ac.uk/gwas/rest/api/v2"
+  gwas_page_size: 100
+  gwas_max_pages: 30
+  ensembl_base: "https://rest.ensembl.org"
+  gprofiler_base: "https://biit.cs.ut.ee/gprofiler/api/gost/profile/"
+
+analysis:
+  fdr_threshold: 0.05
+  significance_label: "genome-wide significant"
+  include_child_traits: false

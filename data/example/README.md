@@ -1,0 +1,1 @@
+No fabricated biological results are included in this repository. Add a clearly labelled toy/example dataset here only if you need to demonstrate file formats. Never mix illustrative rows with real GWAS observations.

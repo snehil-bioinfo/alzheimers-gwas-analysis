@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as a student computational genomics project."
+title: "Alzheimer's Disease Computational Genomics"
+type: software
+authors:
+  - family-names: "Baranwal"
+    given-names: "Snehil"
+version: 1.0.0
+date-released: 2026-12-26
